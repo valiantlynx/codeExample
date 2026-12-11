@@ -42,6 +42,7 @@ function App(props) {
         <BrowserRouter forceRefresh={true}>
             <div className="container">
                 <Link
+                
                     to="/" >
                     <center>
                         <img
@@ -54,8 +55,8 @@ function App(props) {
                     </center>
                 </Link>
                 <div className="divider"></div>
-                <Link className="link" to="/initial" >Initial Balance</Link>
-                <Link className="link" to="/current">Current Balance</Link>
+                <Link reloadDocument className="link" to="/initial" >Initial Balance</Link>
+                <Link reloadDocument className="link" to="/current">Current Balance</Link>
 
 
                 <div className="divider"></div>
